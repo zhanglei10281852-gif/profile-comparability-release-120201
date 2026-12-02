@@ -7,6 +7,11 @@
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "inspect": "node inspect-inputs.mjs",
+    "demo": "node cli.mjs demo",
+    "verify": "node cli.mjs demo --json",
+    "scan": "node cli.mjs scan F1 precise 13",
+    "serve": "node cli.mjs serve --port 8787"
   }
 }
