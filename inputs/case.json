@@ -1,0 +1,223 @@
+{
+  "devices": {
+    "S": {
+      "mode": "avg",
+      "mark": "v1"
+    },
+    "R": {
+      "mode": "raw",
+      "mark": "v1"
+    },
+    "E": {
+      "mode": "raw",
+      "mark": "v2",
+      "newMarkIndependentBound": [
+        -1,
+        1
+      ]
+    }
+  },
+  "marks": {
+    "v1": {
+      "span": [
+        0,
+        10
+      ],
+      "commonError": [
+        -1,
+        1
+      ]
+    },
+    "v2": {
+      "span": [
+        10,
+        20
+      ],
+      "commonError": [
+        -1,
+        1
+      ]
+    }
+  },
+  "block": {
+    "mid": {
+      "slots": [
+        2,
+        3
+      ],
+      "certified": [
+        9,
+        11
+      ],
+      "shared": true
+    },
+    "edge": {
+      "slots": [
+        0,
+        1
+      ],
+      "certified": [
+        7,
+        13
+      ],
+      "shared": false
+    }
+  },
+  "reports": [
+    [
+      "F1",
+      "S",
+      "v1",
+      "normal",
+      "mid",
+      3,
+      [
+        10
+      ]
+    ],
+    [
+      "F1",
+      "R",
+      "v1",
+      "normal",
+      "mid",
+      3,
+      [
+        10,
+        10
+      ]
+    ],
+    [
+      "F1",
+      "S",
+      "v1",
+      "normal",
+      "edge",
+      4,
+      [
+        10
+      ]
+    ],
+    [
+      "F2",
+      "E",
+      "v2",
+      "reversed",
+      "edge",
+      11,
+      [
+        7,
+        13
+      ]
+    ]
+  ],
+  "orders": {
+    "old": {
+      "groupAvg": [
+        9,
+        11
+      ],
+      "deadline": 15,
+      "unit": "F1"
+    },
+    "precise": {
+      "each": [
+        9,
+        11
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "deadline": 14,
+      "unit": "F1"
+    },
+    "independent": {
+      "each": [
+        6,
+        14
+      ],
+      "slots": [
+        0,
+        1
+      ],
+      "deadline": 18,
+      "unit": "F2"
+    }
+  },
+  "history": [
+    [
+      "accept",
+      "old",
+      "H17",
+      7
+    ],
+    [
+      "shipIntent",
+      "old",
+      13
+    ]
+  ],
+  "windows": [
+    {
+      "device": "E",
+      "span": [
+        11,
+        13
+      ],
+      "fits": [
+        "F1",
+        "F2"
+      ],
+      "capacity": 1
+    }
+  ],
+  "controls": {
+    "ambiguousEdge": [
+      [
+        10,
+        10
+      ],
+      [
+        7,
+        13
+      ]
+    ],
+    "lateCorrection": {
+      "mark": "v1",
+      "zone": "edge",
+      "effective": [
+        4,
+        5
+      ]
+    },
+    "rereadF1": [
+      "F1",
+      "E",
+      "v2",
+      "normal",
+      "edge",
+      12,
+      [
+        10,
+        10
+      ]
+    ],
+    "wareScan": [
+      "scan",
+      "F1",
+      "precise",
+      13
+    ]
+  },
+  "fixtures": {
+    "centralComparison": {
+      "sharedBias": true,
+      "required": "same mark"
+    },
+    "edgeComparison": {
+      "requires": "actual raw coverage"
+    },
+    "sameUnitRequired": true
+  }
+}
